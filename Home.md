@@ -1,1 +1,1 @@
-Welcome to the igor-CommandPanel wiki!
+CommandPanelはIgor Proでシェルのようなコマンドの補完，展開を行うためのコマンドラインインターフェースです．
