@@ -1,12 +1,14 @@
 {
   default_fontsize = 16
-  orientation = portrait
-  node_height = 32
-  span_height = 20
+  /* orientation = portrait */
+  /* node_height = 32 */
+  /* span_height = 20 */
+  node_width = 90
+  span_width = 15
   
   Ls[label = "強い行分割"]
   Al[label = "エイリアス展開"]
-  Br[label = "ブレース展開"]
+  Br[label = "ブレース\n展開"]
   Pa[label = "パス名展開"]
   Lw[label = "弱い行分割"]
   Cp[label = "括弧の補完"]
