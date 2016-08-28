@@ -7,6 +7,6 @@ CommandPanelは，入力された文字列を実行する前に規則に従っ�
 ![expand_igor](https://github.com/ryotako/igor-CommandPanel/wiki/figure/expand_igor.png)
 
 ### CommandPanelにおける展開の流れ
-展開は以下の順に行われます．
+CommandPanelでは，以下の6種の展開が順に行われます．
 
 ![expand_flow](https://github.com/ryotako/igor-CommandPanel/wiki/figure/expand_flow.png)
