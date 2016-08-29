@@ -1,6 +1,6 @@
 ## パネルの作成
-CommandPanel.ipfをIgor Proに読み込むと，デフォルトではメニューバーに`CommandPanel`という項目が増えます．
-このメニューから`New Command Panel`をクリックすると以下の様なパネルが生成されます．
+CommandPanel.ipfをIgor Proに読み込むと，デフォルトではメニューバーに`CommandPanel`という項目が追加されます．
+このメニューから`New Command Panel`をクリックすると以下のようなパネルが生成されます．
 
 Igor Proの標準のコマンドウィンドウと異なり，CommandPanelは複数作成することが可能です．
 
