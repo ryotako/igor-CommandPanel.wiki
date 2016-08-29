@@ -10,3 +10,20 @@ CommandPanelは，入力された文字列を実行する前に規則に従っ�
 CommandPanelでは，以下の6種の展開が順に行われます．
 
 ![expand_flow](https://github.com/ryotako/igor-CommandPanel/wiki/figure/expand_flow.png)
+
+
+## エイリアス展開
+以下のような書式で、コマンドの別名(エイリアス)を設定することができます。
+```
+alias cp=Duplicate/O // cpをDuplicate/Oの別名に設定
+Make wave
+cp wave wave_cp
+```
+
+## ブレース展開
+
+## パス名展開
+
+## 強い/弱い行分割
+
+## 括弧の補完
