@@ -16,7 +16,10 @@ override constant CommandPanel_HistIgnoreDups = 1
 ## オプション一覧
 
 #### strconstant CommandPanel_Menu = "CommandPanel"
-メニューバーに表示されるタイトルの名前です．セミコロン`;`を区切り文字としたリストを与えた場合，最初の要素がメニューバーの項目名，二個目以降の要素がサブメニューの項目名として扱われます．
+メニューバーに表示されるタイトルの名前です．セミコロン`;`を区切り文字としたリストを与えた場合，最初の要素がメニューバーの項目名，二個目以降の要素がサブメニューの項目名として扱われます．たとえば以下のように設定すると，CommandPanelのメニューが「その他」メニューの内部に配置されます．
+```igorpro
+override strconstant CommandPanel_Menu = "Misc;-;(CommandPanel"
+```
 
 #### strconstant CommandPanel_Font = "Arial"
 CommandPanelで使用されるフォントです．日本語を表示したい場合，日本語に対応したフォントに上書きする必要があります．
@@ -28,16 +31,19 @@ CommandPanelで使用されるフォントのサイズです．
 #### constant    CommandPanel_WinWidth = 300
 パネルを新規作成した際の，パネルの高さと幅です．
 
-#### strconstant CommandPanel_WinTitle = "\"[\"+IgorInfo(1)+\"] \"+GetDataFolder(1)"
-パネルのタイトルとして表示される文字列です．単に"Panel"と出力させたい場合，ダブルクォーテーションを含めて`"\"Panel\""`とする必要があります．デフォルト値のように関数を使用することができます．
+#### strconstant CommandPanel_WinTitle = "'['+IgorInfo(1)+'] '+GetDataFolder(1)"
+パネルのタイトルとして表示される「文字列として解釈される文字列」を指定します．
 
-#### constant    CommandPanel_KeySwap    = 0
+文字列を戻り値とする関数が使用可能である代わりに，単に文字列を表示したい場合はダブルクォートで囲う必要があります．
+たとえば単に"CommandPanel"と表示させたい場合，ダブルクォーテーションを含めて`"\"CommandPanel\""`とする必要があります．文字列中でのダブルクォーテーションの記述が冗長になるため，シングルクォートで代用することもできます．つまり，`"'CommandPanel'"`のように書くことができます．
+
+#### constant    CommandPanel_KeySwap = 0
 `Enter`と`Shift+Enter`の挙動を交換します．
 Igor ProのSetVariableコントロールでは，上下キーや`Tab`のような，候補を選択に使われることの多いキーが`Enter`として扱われます．
 このようなキーによる誤実行が多い場合には，このオプションを1に設定すると便利です．
 
 #### constant    CommandPanel_IgnoreCase = 1
-バッファの絞り込み(検索)を行う際に大文字小文字の違いを無視します．基本的にIgor Proのコマンドは大文字小文字を区別しないため，デフォルトで有効になっています．
+バッファの絞り込み(検索)を行う際に大文字小文字の違いを無視します．基本的にIgor Proのプロシージャでは大文字小文字を区別しないため，デフォルトで有効になっています．
 
 #### constant CommandPanel_HistEraseDups = 0
 コマンド履歴から，重複したコマンドを取り除きます．
