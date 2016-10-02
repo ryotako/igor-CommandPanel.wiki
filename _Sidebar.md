@@ -3,3 +3,4 @@
 3. [補完](Completion)
 4. [展開](Expansion)
 5. [オプション](Option)
+6. [関数一覧](Functions)
