@@ -39,21 +39,6 @@ Igor ProのSetVariableコントロールでは，上下キーや`Tab`のよう�
 #### constant    CommandPanel_IgnoreCase = 1
 バッファの絞り込み(検索)を行う際に大文字小文字の違いを無視します．基本的にIgor Proのコマンドは大文字小文字を区別しないため，デフォルトで有効になっています．
 
-#### strconstant CommandPanel_Complete   = "CommandPanel_Complete()"
-補完時に呼ばれる関数の名称です．
-
-#### strconstant CommandPanel_Execute    = "CommandPanel_Execute()"
-コマンドの実行時に呼ばれる関数の名称です．
-
-#### constant    CommandPanel_ClickSelect   = 0
-バッファをクリックすると，その行がコマンドラインに送られます．
-
-#### constant    CommandPanel_DClickSelect  = 1
-バッファをダブルクリックすると，その行がコマンドラインに送られます．
-
-#### constant    CommandPanel_DClickExecute = 0
-バッファをダブルクリックすると，その行が実行されます．
-
 #### constant CommandPanel_HistEraseDups = 0
 コマンド履歴から，重複したコマンドを取り除きます．
 
