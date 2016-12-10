@@ -23,7 +23,7 @@ CommandPanel_SetBuffer(wave0, line = wave1) // 実行文字列のみwave1に変�
 CommandPanel_SetBuffer(wave0, line = wave1, buffer = wave2) // 実行文字列をwave1に，表示文字列をwave2に変更．
 ```
 
-## 例
+## 例1
 `CommandPanel_SetBuffer`関数を用い，組み込み関数・操作関数のヘルプを引く次のような関数が定義できます．
 
 [[CommandPanel_Helps.gif | width = 600px]]
@@ -56,4 +56,33 @@ End
 |検索対象(word)|表示内容(buffer)|実行するコマンド(line)|
 |---|---|----|
 |XXX|[DisplayHelpTopic] "XXX"|DiplayHelpTopic "XXX"|
+
+## 例2
+指定したプロシージャウィンドウの全文をバッファに表示し，選択行にジャンプする関数です．
+
+[[CommandPanel_CodeJump.gif | width = 600px]]
+
+```igorpro
+Function CodeJump(procWin)
+	String procWin
+	
+	if(ItemsInList(WinList(procWin,";","WIN:128")) == 0)
+		String list = WinList("*",";","WIN:128")
+		Variable n = ItemsInList(list)
+	
+		Make/FREE/T/N=(n) word = StringFromList(p, list)
+		Make/FREE/T/N=(n) buffer = "[jump] " + word
+		Make/FREE/T/N=(n) line = "CodeJump(¥"" + word + "¥")"	
+	else
+		String text = ProcedureText("", 0, procWin)
+		Variable m = ItemsInList(text, "¥r")
+
+		Make/FREE/T/N=(m) word = StringFromList(p, text, "¥r")
+		Make/FREE/T/N=(m) buffer = "[" + Num2Str(p) + "] " + word 
+		Make/FREE/T/N=(m) line = "DisplayProcedure/W=$¥"" + procWin + "¥"/L=" + Num2Str(p)
+	endif
+
+	CommandPanel_SetBuffer(word, buffer = buffer, line = line)
+End
+```
 
