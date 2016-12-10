@@ -21,10 +21,10 @@ override constant CommandPanel_HistIgnoreDups = 1
 override strconstant CommandPanel_Menu = "Misc;-;(CommandPanel"
 ```
 
-#### strconstant CommandPanel_Font = "Arial"
-CommandPanelで使用されるフォントです．日本語を表示したい場合，日本語に対応したフォントに上書きする必要があります．
+#### strconstant CommandPanel_Font = ""
+CommandPanelで使用されるフォントです．空文字列を指定した場合，エクスペリメントのデフォルトのフォントが使用されます．
 
-#### constant    CommandPanel_Fontsize = 12
+#### constant    CommandPanel_Fontsize = 13
 CommandPanelで使用されるフォントのサイズです．
 
 #### constant    CommandPanel_WinHeight = 300
