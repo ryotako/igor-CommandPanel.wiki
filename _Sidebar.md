@@ -5,3 +5,4 @@
 5. [オプション](Option)
 6. [関数一覧](Functions)
   1. [CommandPanel_SetBufferのオプション](CommandPanel_SetBuffer)
+7. [リリースノート](ReleaseNote)
