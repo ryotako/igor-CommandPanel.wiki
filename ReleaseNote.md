@@ -1,3 +1,7 @@
+- version 0.4.0
+    - 設定の方法を定数の上書きではなくGUIに変更
+    - プロシージャファイルを1ファイルに統合
 - version 0.3.0
     - Igor Pro 7に対応
+    - CommandPanel Help.ihfの追加
     - バッファの複数行選択の導入
